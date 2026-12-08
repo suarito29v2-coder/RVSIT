@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.AppRevistasCientificas" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uteq_primary</item>
+        <item name="colorSecondary">@color/uteq_accent_gold</item>
+        <item name="android:statusBarColor">@color/uteq_bg_main</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.AppRevistasCientificas" parent="Base.Theme.AppRevistasCientificas" />
+</resources>
